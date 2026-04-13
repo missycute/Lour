@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lourdes Gallery</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="introScreen" class="intro-screen">
+    <div class="intro-bg-shine"></div>
+    <div class="intro-center">
+      <div class="intro-ring"></div>
+      <button id="enterBtn" class="enter-btn" type="button" aria-label="Enter">
+        <span class="enter-btn-gloss"></span>
+        <span class="enter-btn-text">Enter</span>
+        <span class="electric-border"></span>
+      </button>
+    </div>
+  </div>
+
+  <main id="mainPage" class="main-page hidden">
+    <div class="bg-vignette"></div>
+    <div class="bg-orb orb-left"></div>
+    <div class="bg-orb orb-right"></div>
+    <div class="bg-sheen"></div>
+
+    <section class="scene">
+      <div id="photoScatter" class="photo-scatter" aria-label="Scattered photo gallery"></div>
+
+      <div class="ui-hotspots">
+  <button id="aboutBtn" class="floating-btn icon-only-btn" type="button" aria-label="Sobre Mi">
+    <span class="btn-icon">👤</span>
+  </button>
+
+  <button id="togglePlayerBtn" class="floating-btn icon-only-btn" type="button" aria-label="Music">
+    <span class="btn-icon">▶</span>
+  </button>
+</div>
+
+      <div class="mini-player" id="miniPlayer" aria-hidden="true">
+        <div class="player-top">
+          <div class="cover">♪</div>
+          <div class="track-info">
+            <div class="track-title">Your Song</div>
+            <div class="track-subtitle">Mini floating player</div>
+          </div>
+        </div>
+
+        <div class="controls">
+          <button class="control-btn" id="playPauseBtn" type="button" aria-label="Play or pause">
+            ▶
+          </button>
+        </div>
+
+        <div class="volume-wrap">
+          <span>🔊</span>
+          <input
+            type="range"
+            min="0"
+            max="100"
+            value="50"
+            class="volume-slider"
+            id="volumeSlider"
+          />
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="bioModal" class="modal-overlay" aria-hidden="true">
+    <div class="bio-modal" role="dialog" aria-modal="true" aria-labelledby="bioTitle">
+      <button id="closeModalBtn" class="close-modal" type="button" aria-label="Cerrar">
+        ×
+      </button>
+
+      <div class="bio-shine"></div>
+
+      <p class="bio-kicker">Perfil</p>
+      <h2 id="bioTitle">Sobre Mi</h2>
+
+      <div class="bio-content">
+        <div class="bio-row">
+          <span class="bio-label">Nombre :</span>
+          <span class="bio-value">Lourdes</span>
+        </div>
+
+        <div class="bio-row">
+          <span class="bio-label">De :</span>
+          <span class="bio-value">Uruguay</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="youtube-player"></div>
+
+  <script src="https://www.youtube.com/iframe_api"></script>
+  <script src="script.js"></script>
+</body>
+</html>
